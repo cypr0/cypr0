@@ -1,66 +1,24 @@
-# Hi, I'm Phil (aka `cypr0`)
+<img src="assets/portrait.svg" align="right" width="190" alt="ASCII portrait of cypr0">
 
-Cybersecurity expert & IT lawyer working where law, infrastructure, and security meet.  
-CISO by day, security tinkerer and homelab enthusiast by night.
+# Phil · `cypr0`
 
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/cypr0?style=social)](https://github.com/sponsors/cypr0)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-006192?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cypr0)
+I translate between two languages that rarely share a room: **regulation** and **infrastructure**.
+As a CISO and IT lawyer, I want every requirement to end up as something a machine can check.
 
----
+| When the auditor asks … | … I want the answer to be |
+|---|---|
+| *"Show me your controls."* | Controls as code in OSCAL, versioned in Git |
+| *"Prove that they work."* | Automated checks and collected evidence, not screenshots |
+| *"Who changed what, and when?"* | GitOps: every change is a commit you can trace and revert |
+| *"Is this device hardened?"* | CIS Benchmark profiles, applied and verified by script |
+| *"Does the law really require that?"* | A lawyer's reading of the actual text, not a vendor's summary |
 
-## What I do
+### Where this lives
 
-- Design and run information security programs with a strong blue-team mindset
-- Translate regulatory and legal requirements into practical, secure architectures
-- Focus on privacy by design, security by default, and evidence-based decisions
+- [**k8s-ops**](https://github.com/cypr0/k8s-ops): a homelab platform on Talos and Flux, run like production
+- [**mac-bootstrap**](https://github.com/cypr0/mac-bootstrap): macOS 27 hardened along the CIS Benchmark, idempotent and re-runnable
+- [**oscal-catalog-creator**](https://github.com/cypr0/oscal-catalog-creator): Markdown in, validated OSCAL catalogs out
 
-My background as both a CISO and IT lawyer helps bridge the gap between
-“what the regulation says” and “what we can actually build and operate.”
+Find me on [LinkedIn](https://www.linkedin.com/in/cypr0).
 
----
-
-## What I’m currently interested in
-
-- **OSCAL & Compliance as Code**  
-  Modeling controls, systems, and evidence in a way that:
-  - is machine-readable
-  - is version-controlled
-  - can be integrated into CI/CD and infrastructure workflows
-
-- **Audit automation**  
-  Exploring how far we can push:
-  - automated evidence collection
-  - continuous control monitoring
-  - fully automated audit reporting
-
-  Most of this work is internal/experimental for now, but it strongly influences
-  how I think about security architecture and documentation.
-
-- **Home cluster & GitOps**  
-  Migrating a classic Docker-based home server to a Kubernetes-based home cluster:
-  - GitOps-driven management
-  - declarative everything
-  - secure-by-default setup, even “just” for a homelab
-
----
-
-## Please read before using any code
-
-> **Note**  
-> Do not use any code or configuration from my repositories in an operational or
-> production environment without first:
-> - testing it thoroughly in a non-operational environment, and  
-> - reviewing it for your specific use case, risk appetite, and legal/regulatory context.
-
-Security and compliance are always context-dependent.
-
----
-
-## Support my work
-
-If my projects or write-ups are useful to you and you’d like to say thanks:
-
-- GitHub Sponsors (one-time or recurring):  
-  👉 https://github.com/sponsors/cypr0  
-
-Even a virtual :coffee: helps justify spending more time on open work.
+<sub>Shared as-is. Security depends on context: review and test before you rely on anything here.</sub>
