@@ -1,9 +1,11 @@
-<img src="assets/portrait.svg" align="right" width="190" alt="ASCII portrait of cypr0">
-
 # Phil · `cypr0`
+
+<img src="assets/portrait.svg" align="right" width="190" alt="ASCII portrait of cypr0">
 
 I translate between two languages that rarely share a room: **regulation** and **infrastructure**.
 As a CISO and IT lawyer, I want every requirement to end up as something a machine can check.
+
+<br clear="right">
 
 | When the auditor asks … | … I want the answer to be |
 |---|---|
