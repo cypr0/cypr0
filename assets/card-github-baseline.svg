@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-label="github-baseline: Every repository checked against a baseline, results in OSCAL.">
+<title>github-baseline</title>
+<rect x="0.5" y="0.5" width="399" height="249" rx="14" fill="#f4f1ea" stroke="#d9d4c7"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+  <text x="28" y="66" font-size="44" font-weight="800" fill="#e4572e" letter-spacing="-1">03</text>
+  <text x="372" y="58" font-size="26" fill="#161616" text-anchor="end">↗</text>
+  <text x="28" y="112" font-size="30" font-weight="700" fill="#161616" letter-spacing="-0.5">github-baseline</text>
+  <text x="28" y="150" font-size="19" fill="#5c5a55">Every repository checked against</text><text x="28" y="176" font-size="19" fill="#5c5a55">a baseline, results in OSCAL.</text>
+</g>
+<line x1="28" y1="200" x2="372" y2="200" stroke="#d9d4c7"/>
+<text x="28" y="226" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#5c5a55">OSCAL · PYTHON · ACTIONS</text>
+</svg>
